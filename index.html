@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>To Do App</title>
+
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>لیست کارها</h1>
+
+            <button id="themeBtn">
+                🌙
+            </button>
+        </div>
+
+
+        <div class="input-box">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="................................................................................................................................................."
+            >
+
+            <button id="addBtn">
+                اضافه کردن
+            </button>
+
+        </div>
+
+
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                همه
+            </button>
+
+            <button class="filter" data-filter="active">
+                در حال انجام
+            </button>
+
+            <button class="filter" data-filter="completed">
+                انجام شده
+            </button>
+
+        </div>
+
+
+        <ul id="taskList"></ul>
+
+
+        <div class="footer">
+
+            <span id="taskCount">
+                0 کار باقی مانده
+            </span>
+
+            <button id="clearCompleted">
+                حذف انجام‌شده‌ها
+            </button>
+
+        </div>
+
+    </div>
+  <div class="task-content">
+
+            
+
+            </div>
+
+
+
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
